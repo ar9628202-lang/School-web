@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let secretNumber = 7;
+let correct = false;
+for(let i = 1; i <= 3; i++){
+    let guess = Number(prompt("guess the secret number (1-10).Attempt" + i));
+    if(guess== secretNumber){
+        alert("Correct guess!");
+        correct=true;
+        break;
+    }
+    else if (guess > secretNumber){
+        alert("Too high! Try again.");
+    }
+    else{
+        alert("Too low! Try again.");
+    }
+}
+if(correct == true){
+    document.write("Congratulations! You Won!");
+}
+else{
+    document.write("Game over! Better Luck Next Time.");
+}
+    </script>
+</body>
+</html>

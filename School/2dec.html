@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let students = [
+            { name: "ali", age: 12, marks: 99 },
+            { name: "aliza", age: 22, marks: 76 },
+            { name: "alisa", age: 14, marks: 86 },
+            { name: "alisha", age: 15, marks: 16 },
+            { name: "alina", age: 16, marks: 26 }
+        ]
+        students.forEach(students =>{console.log(students.age)})
+students.push(111)
+console.log(students)
+
+students.pop()
+    console.log(students)
+
+    let newStudents = students.filter(students => students.marks >= 70)
+console.log(newStudents)
+
+let newstudents2 = students.map(students => students.marks*2)
+console.log(newstudents2)
+
+let prices = [500,200,100,]
+let newprices = prices.map(prices => prices*0.9)
+console.log(newprices)
+
+let usernames =["john","michael","morgan"]
+let fixedUsernames = usernames.map(usernames =>  "@" + usernames)
+console.log(fixedUsernames)
+
+let animals = ["cat","elephant","dog","fish","ant"]
+let newAnimals = animals.filter(animals => animals.length<=3)
+console.log(newAnimals)
+ const classInfo = [
+    {name:"ali",grade:88},
+    {name:"ahmed",grade:98},
+{name:"alayna",grade:78},
+{name:"aliza",grade:80},
+]
+let topstudents = classInfo.filter(c => c.grade >=80)
+let studentnames = topstudents.map(c => c.name)
+console.log(studentnames)
+
+const products = [
+  {
+    id: 1,
+    name: "Wireless Headphones",
+    imageSrc: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400",
+    price: 49.99,
+    inStock: true
+  },
+  {
+    id: 2,
+    name: "Smart Watch",
+    imageSrc: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
+    price: 79.99,
+    inStock: true
+  },
+  {
+    id: 3,
+    name: "Running Shoes",
+    imageSrc: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+    price: 59.99,
+    inStock: false
+  },
+  {
+    id: 4,
+    name: "Backpack",
+    imageSrc: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400",
+    price: 39.99,
+    inStock: true
+  }
+]
+
+let newproducts = products.filter(p=> products.inStock= true ) .map(p=> products.price*2,products.name )
+  console.log(newproducts)
+    </script>
+</body> 
+
+</html>

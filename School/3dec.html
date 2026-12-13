@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // let numbers = [2, 8, 6, 4, 3, 0]
+        // // numbers.sort()
+        // // console.log(numbers)
+        // let student = [
+        //     { name: "aliza", age: 16, marks: 97 },
+        //     { name: "alianaa", age: 14, marks: 87 },
+        //     { name: "alina", age: 11, marks: 67 },
+        //     { name: "alisha", age: 10, marks: 47 }
+        // ]
+         student.sort((a, b) => a.age - b.age)
+        // // console.log(student)
+
+        // let foundNumber = numbers.find(n => n == 8)
+        // console.log(foundNumber)
+
+        // let foundstudent = student.find(s => s.name == "aliza")
+        // console.log(foundstudent)
+
+        // let indexoffoundstudent = student.findIndex(s => s.name == "aliza")
+        // console.log(indexoffoundstudent)
+
+        // numbers.reverse()
+        // console.log(numbers)
+
+        // student.reverse()
+        // console.log(student)
+        // let isnumberthere = numbers.includes(8)
+        // console.log(isnumberthere)
+
+        // let largenum = numbers.some(n => n >= 6)
+        // console.log(largenum)
+
+        // let smallnum = numbers.every(n => n > 8)
+        // console.log(smallnum)
+
+
+        let student = [
+            { name: "aliza", age: 16, marks: 97 },
+            { name: "alianaa", age: 14, marks: 87 },
+            { name: "alina", age: 11, marks: 67 },
+            { name: "alisha", age: 10, marks: 47 }
+        ]
+//         let topstudents = student.filter(s => s.marks < 80)
+// let studentnames = topstudents.map(s => s.marks + 10)
+// console.log(studentnames)
+
+let moremarks = student.map(s => ({...s, marks: s.marks*2}))
+  console.log(moremarks)  
+//   let topstudents = student.filter(s => s.marks < 80)
+// let studentnames = topstudents.map(s => s.marks + 10)
+// console.log(studentnames)
+    
+  </script>
+</body>
+
+</html>

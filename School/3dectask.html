@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+          const products = [
+            {
+                id: 1,
+                name: "Headphones",
+                imageSrc: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400",
+                 price: 20,
+                inStock: true
+            },
+            {
+                id: 2,
+                name: "Leather jacket",
+                imageSrc: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
+                price: 70,
+                inStock: true
+            },
+            {
+                id: 3,
+                name: "joggers",
+                imageSrc: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+                price: 210,
+                inStock: false
+            },
+            {
+                id: 4,
+                name: "charger",
+                imageSrc: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400",
+                price: 100,
+                inStock: true
+    }
+    ];
+    products.sort((a,b) => a.price-b.price)
+    console.log(products)
+
+
+    let moreprice = products.map(p => ({...p, price: p.price*2}))
+    console.log(moreprice)
+
+    let instockproducts= products.filter(p => p.inStock == true)
+         console.log(instockproducts)
+
+         let lproducts = products.filter(p => p.name.startsWith("L"));
+         console.log(lproducts);
+
+         products.forEach(p => {
+            console.log(p.name, p.price);
+         });
+
+         let foundproduct = products.find(p=> p.price < 50)
+        console.log(foundproduct)
+
+        let expproducts = products.filter(p => p.price > 50);
+         console.log(expproducts)
+    </script>
+</body>
+</html>

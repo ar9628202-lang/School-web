@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        num1=   prompt("enter first number ")
+        num2= prompt("enter second number ")
+        op= prompt("enter +,-,* or /")
+    
+ if (op=="+"){
+    alert(Number(num1)+ Number(num2))
+}
+else if(op== "-"){
+    alert(num1-num2)
+}
+else if(op== "*"){
+    alert(num1*num2)
+}
+else if(op== "/"){
+    alert(num1-num2)
+}
+else{
+    alert("enter valid operator")
+}
+
+function calculateBill(units){
+    let bill;
+    if(units>=1 && units<=100){
+        bill=(units*10);
+    }
+    else if (units>=101 && units<=200){
+        bill=(units*15);
+    }
+    else if (units>200){
+        bill=(units*20);
+    }
+        else{
+            bill=("invalid units")
+        }
+        return bill;
+}
+for(let i = 1; i <=5; i++){
+    let units= Number(prompt("Enter electricity units for customer"+i));
+    let bill = calculateBill(units);
+    document.write("customer" +i+ "<br>")
+    document .write("units:" + units+ "<br>")
+    document.write("bill: Rs."+ bill +"<br><br>");
+}
+
+let secretNumber = 7;
+let correct = false;
+for(let i = 1; i <= 3; i++){
+    let guess = Number(prompt("guess the secret number (1-10).Attempt" + i));
+    if(guess== secretNumber){
+        alert("Correct guess!");
+        correct=true;
+        break;
+    }
+    else if (guess > secretNumber){
+        alert("Too high! Try again.");
+    }
+    else{
+        alert("Too low! Try again.");
+    }
+}
+if(correct == true){
+    document.write("Congratulations! You Won!");
+}
+else{
+    document.write("Game over! Better Luck Next Time.");
+}
+         </script>
+</body>
+</html>

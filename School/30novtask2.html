@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let movies = [
+    {
+        title: "Avengers",
+        genre: "Action",
+        rating: 9
+    },
+    {
+        title: "Titanic",
+        genre: "thriller",
+        rating: 8
+    },
+    {
+        title: "Fast X",
+        genre: "Action",
+        rating: 8.5
+    },
+    {
+        title: "Frozen",
+        genre: "Animation",
+        rating: 7
+    },
+    {
+        title: "Joker",
+        genre: "Drama",
+        rating: 9
+    }
+];
+
+movies.forEach((o) => {
+    console.log("Title:" + o.title + " Genre:" + o.genre + " Rating:" + o.rating);
+});
+
+
+let highRating = movies.filter((o) => {
+    return o.rating > 8;
+});
+
+console.log("Movies with rating greater than 8:");
+console.log(highRating);
+
+
+
+let actionMovies = movies.filter((o) => {
+    return o.genre === "Action";
+});
+
+console.log("Action Movies:");
+console.log(actionMovies);
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>library management</title>
+</head>
+<body>
+    <script>
+let books = [
+    {title: "Harry Potter", author: "J.K Rowling", available: true},
+    {title: "The Alchemist", author: "Paulo Coelho", available: false},
+    {title: "Rich Dad Poor Dad", author: "Robert Kiyosaki", available: true},
+    {title: "The Jungle Book", author: "Rudyard Kipling", available: false},
+    {title: "Atomic Habits", author: "James Clear", available: true}
+];
+
+console.log("All Books:");
+
+books.forEach((o) => {
+    console.log(o.title, o.author, o.available);
+});
+
+console.log("Book Availability:");
+
+books.forEach((o) => {
+    if (o.available === true) {
+        console.log(o.title, "Available");
+    } else {
+        console.log(o.title, "Not Available");
+    }
+});
+
+
+let availableBooks = books.filter((o) => {
+    return o.available === true;
+});
+
+console.log("Total Available Books:", availableBooks.length);
+
+
+    </script>
+</body>
+</html>

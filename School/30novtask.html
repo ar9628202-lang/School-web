@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let obj=[
+            {
+                item: "shirt",
+                price: "1000",
+                quantity: "10"
+            },
+             {
+                item: "cap",
+                price: "500",
+                quantity: "9"
+            },
+             {
+                item: "jacket",
+                price: "3000",
+                quantity: "20"
+            },
+        ]
+        obj.forEach(o=>{
+            console.log("name:"+ o.item+"\nmarks:"+o.price+"\nquantity:"+o.quantity)
+        })
+        let total=0;
+        obj.forEach((o)=>{
+            total = total +(o.price * o.quantity);
+        });
+        console.log("Total Bill:",total);
+        let discount=0;
+        if(total > 5000){
+            discount = total * 10 / 100;
+        }
+        let finalBill = total-discount;
+        console.log("discount:", discount);
+        console.log("final Bill:", finalBill);
+
+
+    </script>
+</body>
+</html>

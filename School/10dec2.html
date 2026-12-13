@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopMaster | PITP Web Engineering</title>
+<style>
+*{margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif;}
+nav{
+background:#2d3436;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+}
+nav b{font-size:22px;}
+nav b span{color:orange;}
+nav a{color:white; text-decoration:none; margin-left:20px; font-size:14px;}
+.hero{
+background:linear-gradient(90deg,#2c5f7c,#3a8ab5);
+color:white;
+margin:20px;
+border-radius:20px;
+padding:50px 40px;
+}
+.hero small{
+background:orange;
+color:black;
+padding:5px 10px;
+border-radius:20px;
+font-size:11px;
+font-weight:bold;
+}
+.hero h1{font-size:48px; margin:15px 0; line-height:1.1;}
+.hero p{width:55%; color:#e0e0e0; font-size:15px;}
+.hero button{
+background:orange;
+border:none;
+padding:10px 20px;
+border-radius:8px;
+margin-top:20px;
+cursor:pointer;
+font-weight:bold;
+}
+.section{padding:10px 40px;}
+.section small{color:orange; font-size:11px; letter-spacing:2px; font-weight:bold;}
+.section h2{margin:5px 0 15px 0;}
+#search{
+width:100%;
+padding:12px;
+border:1px solid #ddd;
+border-radius:8px;
+margin-bottom:20px;
+}
+.container{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+.card{
+border:1px solid #ddd;
+border-radius:15px;
+width:230px;
+padding:15px;
+text-align:center;
+}
+.card img{width:100%; height:180px; object-fit:contain;}
+.card h3{font-size:15px; margin:10px 0;}
+.card p{color:green; font-weight:bold;}
+.card button{
+background:#2d3436;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:8px;
+margin-top:10px;
+cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<nav>
+<b>Shop<span>Master</span></b>
+<div>
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Cart (<span id="cartCount">0</span>)</a>
+<a href="#">Account</a>
+<a href="#">About</a>
+</div>
+</nav>
+
+<div class="hero">
+<small>PITP WEB ENGINEERING - WEEKS 1-6</small>
+<h1>Find your next<br>favorite thing.</h1>
+<p>Discover a hand-picked collection of everyday essentials, technology, fashion and more. Browse products fetched dynamically from an API.</p>
+<button onclick="document.getElementById('products').scrollIntoView()">Explore Products →</button>
+</div>
+
+<div class="section" id="products">
+<small>SHOP COLLECTION</small>
+<h2>Featured Products</h2>
+<input type="text" id="search" placeholder="Search products...">
+<div class="container" id="container"></div>
+</div>
+
+<script>
+let allProducts = []
+let cart = 0
+let container = document.querySelector('#container')
+
+
+fetch('https://fakestoreapi.com/products')
+.then(res => res.json())
+.then(data => {
+  allProducts = data
+  showProducts(allProducts)
+})
+
+
+function showProducts(products){
+  let cards = products.map((p)=>{
+    return `
+    <div class="card">
+      <img src="${p.image}" alt="">
+      <h3>${p.title.slice(0,35)}...</h3>
+      <p>$ ${p.price}</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+    `
+  })
+  container.innerHTML = cards.join("")
+}
+
+
+document.querySelector('#search').addEventListener('input', (e)=>{
+  let value = e.target.value.toLowerCase()
+  let filtered = allProducts.filter((p)=> p.title.toLowerCase().includes(value))
+  showProducts(filtered)
+})
+
+function addToCart(){
+  cart++
+  document.querySelector('#cartCount').innerText = cart
+}
+</script>
+</body>
+</html>

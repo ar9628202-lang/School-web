@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANIMATION</title>
+    <style>
+        @keyframes slideIn {
+            0% {
+                transform: translateX(30px);
+            }
+
+            50% {
+                border-radius: 50%;
+            }
+
+            100% {
+                transform: translateX(500px);
+            }
+        }
+
+
+        .img1 {
+            height: 200px;
+            width: 200px;
+            animation-name: slideIn;
+            animation-duration: 6s;
+            animation-delay: 2s;
+            animation-iteration-count: infinite;
+        }
+
+        .bouncee {
+            animation-name: slideIn;
+            animation-duration: 5s;
+            font-size: 100px;
+
+        }
+
+        .box {
+            height: 200px;
+            width: 200px;
+            background-color: blueviolet;
+            transition: 2s;
+            transform: translateX(300px);
+        }
+
+        .box:hover {
+            background-color: brown;
+
+        }
+
+
+        @keyframes bounce {
+            0% {
+                transform: translateY(0);
+            }
+
+            100% {
+                transform: translateY(-50px);
+            }
+
+        }
+
+        .box2 {
+            background-color: lightblue;
+            border: 0%px solid lightblue;
+            border-radius: 50%;
+            height: 50px;
+            width: 50px;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            margin: 30px;
+            transform: translateX(300px);
+            animation: infinite;
+            animation-name: bounce;
+            animation-duration: 5s;
+            animation: bounce 0.4s infinite alternate;
+        
+        }
+
+
+        .box3 {
+            background-color: lightblue;
+            border: 0%px solid lightblue;
+            border-radius: 50%;
+            height: 50px;
+            width: 50px;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            margin: 30px;
+            transform: translateX(300px);
+            animation: infinite;
+            animation-name: bounce;
+            animation-duration: 3s;
+            animation-delay: 2s;
+            animation: bounce 0.5s infinite alternate;
+            
+        }
+
+        .box4 {
+            background-color: lightblue;
+            border: 0%px solid lightblue;
+            border-radius: 50%;
+            height: 50px;
+            width: 50px;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            margin: 30px;
+            transform: translateX(300px);
+            animation: infinite;
+            animation-name: boxli;
+            animation-duration: 4s;
+            animation-delay: 5s;
+             animation: bounce 0.4s infinite alternate;}
+        
+        
+    </style>
+</head>
+
+<body>
+    <img src="fizza.jpg" class="img1">
+    <div class="bouncee">😘</div>
+    <div class="box"></div>
+    <div>
+        <div class="box2"></div>
+        <div class="box3"></div>
+        <div class="box4"></div>
+    </div>
+</body>
+
+</html>

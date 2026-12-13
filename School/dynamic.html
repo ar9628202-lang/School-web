@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        .card{
+            border: 10px solid black;
+            border-radius: 20px;
+            height: 300px;
+            width: 200px;
+            text-align: center;
+        }
+        img{
+            height: 50%;
+            width: 100%;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- <div class="card">
+    <img src="book 10.avif" alt="">
+    <h2>books</h2>
+    <p>pkr 300</p>
+</div>
+<div class="card">
+    <img src="book 10.avif" alt="">
+    <h2>books</h2>
+    <p>pkr 300</p>
+</div>
+<div class="card">
+    <img src="book 10.avif" alt="">
+    <h2>books</h2>
+    <p>pkr 300</p>
+</div> -->
+
+    </div>
+    <script>
+        let products = [
+            { proimage: "books.10.avif" },
+            { proname: "english" },
+            { proprice: "150" },
+
+            { proimage: "books3.jpg" },
+            { proname: "math" },
+            { proprice: "250" },
+
+            { proimage: "books4...jpg" },
+            { proname: "comp" },
+            { proprice: "200" },
+
+        ];
+        let container= document.querySelector('.container')
+        products.forEach(p=>{
+    let card=`
+  <div class="card">
+     <img src="${p.proimage}" alt="">
+     <h2>${p.proname}</h2>
+     <p>${p.proprice}</p>
+</div>`
+container.innerHTML+=card
+        })
+            </script>
+</body>
+
+</html>

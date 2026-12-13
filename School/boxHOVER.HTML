@@ -1,0 +1,35 @@
+<html>
+
+<head>
+    <title>CSS TRANSITION</title>
+    <style>
+        .box {
+            background-color: antiquewhite;
+            color: blueviolet;
+            height: 200px;
+            width: 200px;
+            border: 6px solid brown;
+            margin: 7px;
+            padding: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transform: translate(190%);
+
+            transition: background-color 1s ease-in-out 0.2s, transform:2s; }
+
+        .box:hover {
+            background-color: aqua;
+            border-style: dashed;
+        
+        }
+    </style>
+</head>
+
+<body>
+    <h1 align="center">MOVE MOUSE OVER THE BOX!</h1>
+    <div class="box">HOVER ME!</div>
+
+</body>
+
+</html>

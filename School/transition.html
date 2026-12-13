@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <title>hover</title>
+        <style>
+            .box{
+                background-color: antiquewhite;
+                color: orange;
+                height: 100px;
+                width: 100px;
+                border: 6px solid brown;
+                border-radius:50%;
+                margin: 7px;
+                padding: 6px;
+        
+            transition: background-color 1s ease-in-out 0.2s,height 0.2s;}
+
+            .box:hover{
+                background-color: aqua;
+                height: 300px;
+                border-style: dashed;}
+
+                .box2{
+                background-color: antiquewhite;
+                color: blue;
+                height: 200px;
+                width: 200px;
+                border: 6px solid blue;
+                border-radius:50%;
+                margin: 7px;
+                padding: 6px;
+ transition: background-color 1s, border-style 1s, transform 1s; }
+
+            .box2:hover{
+                background-color: aqua;
+                border-style: dashed;
+                transform: rotate(180deg);}
+            
+        </style>
+    </head>
+    <body>
+            <div class="box">username</div>
+        </div>
+        <div class="box2">
+        </div>
+
+    </body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transition and CSS Properties Task</title>
+<style>
+ body {
+ font-family: Georgia, "Times New Roman", serif;
+ margin: 25px;
+ color: #111;
+ background: white;
+ }
+ h1 {
+ font-family: Arial, sans-serif;
+ font-size: 25px;
+ color: #222;
+ margin-bottom: 8px;
+ }
+ .task {
+ margin: 22px 0;
+ }
+ .task-title {
+ font-size: 18px;
+ margin-bottom: 8px;
+ }
+ /* 1. Button radius, color and background */
+ .hover-button {
+ margin-left: 18px;
+ padding: 14px 28px;
+ border: 2px solid #222;
+ background: blue;
+ color: white;
+ font-size: 16px;
+ cursor: pointer;
+ transition: all 0.5s ease;
+ }
+ .hover-button:hover {
+ border-radius: 50px;
+ background: orange;
+ color: black;
+ border-color: #9b6500;
+ }
+ /* 2. Box width increase */
+ .green-box {
+ width: 135px;
+ height: 135px;
+ background: green;
+ transition: width 0.7s ease;
+ }
+ .green-box:hover {
+ width: 245px;
+ }
+ /* 3. Box to show content */
+ .content-box {
+ width: 100%;
+ min-height: 52px;
+ padding: 8px;
+ box-sizing: border-box;
+ background: antiquewhite;
+ transition: min-height 0.5s ease;
+ } .extra-content {
+ display: none;
+ }
+ .content-box:hover {
+ min-height: 92px;
+ }
+ .content-box:hover .extra-content {
+ display: block;
+ }
+ /* 4. Image opacity */
+ .opacity-image {
+ width: 205px;
+ height: 122px;
+ object-fit: cover;
+ opacity: 1;
+ transition: opacity 0.5s ease;
+ }
+ .opacity-image:hover {
+ opacity: 0.35;
+ }
+ /* 5. Letter spacing and text transform */
+ .letter-effect {
+ background: yellow;
+ border: 1px solid #999;
+ color: blue;
+ font-size: 28px;
+ font-weight: bold;
+ padding: 3px 6px;
+ text-transform: capitalize;
+ transition: letter-spacing 0.5s ease, text-transform 0.5s ease;
+ }
+ .letter-effect:hover {
+ letter-spacing: 8px;
+ text-transform: uppercase;
+ }
+ /* 6. Background image */
+ .background-picture {
+ width: 245px;
+ height: 125px;
+ background-image: url("cat_assignment.jpg");
+ background-size: cover;
+ background-position: center;
+ border: 1px solid #aaa;
+ transition: background-size 0.5s ease;
+ }
+ .background-picture:hover {
+ background-size: 125%;
+ }
+ /* 7. Filter property */
+ .filter-image {
+ width: 205px;
+ height: 122px;
+ object-fit: cover;
+ filter: grayscale(100%);
+ transition: filter 0.5s ease;
+ }
+ .filter-image:hover {
+ filter: grayscale(0%);
+ }
+</style>
+</head> <body>
+<h1>Transition and CSS Properties Task</h1>
+<div class="task">
+ <div class="task-title">1. Button radius, color and background</div>
+ <button class="hover-button">Hover me</button>
+</div>
+<div class="task">
+ <div class="task-title">2. Box width increase</div>
+ <div class="green-box"></div>
+</div>
+<div class="task">
+ <div class="task-title">3. Box to show content</div>
+ <div class="content-box">
+ Hover me
+ <span class="extra-content">Hello!</span>
+ </div>
+</div>
+<div class="task">
+ <div class="task-title">4. Image opacity</div>
+ <img class="opacity-image" src="cat_assignment.jpg" alt="A small kitten">
+</div>
+<div class="task">
+ <div class="task-title">5. Letter-spacing, text transform</div>
+ <div class="letter-effect">Hover Me</div>
+</div>
+<div class="task">
+ <div class="task-title">6. Background Image</div>
+ <div class="background-picture" role="img" aria-label="Kitten background image"></div>
+</div>
+<div class="task">
+ <div class="task-title">7. Filter property</div>
+ <img class="filter-image" src="cat_assignment.jpg" alt="A kitten with a grayscale filter">
+</div>
+</body>
+</html>
