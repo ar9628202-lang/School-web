@@ -924,3 +924,35 @@ footer {
         font-size: 26px;
     }
 }
+.footer-about,
+.footer-promise,
+.footer-contact {
+    max-width: 450px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.footer-about h3,
+.footer-promise h3,
+.footer-contact h3 {
+    color: #ffd6e0;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.footer-about p,
+.footer-promise p,
+.footer-contact p {
+    color: white;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    .footer {
+        padding: 40px 15px 20px;
+    }
+
+    .footer h2 {
+        font-size: 25px;
+    }
+}
